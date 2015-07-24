@@ -12,29 +12,38 @@
 ### Create Gesture Reader for each gesture (such as flick, long tab, double click)
 
 * create instance with following options.
+* gesture reader for flick case
 
-   * flickTime : 플릭이 일어났는지 아닌지를 판별하는 최소 시간
-   * flickRange : 플릭이 일어났는지 판별하는 최소 너비
-   * clickTime : 더블클릭을 판별하기 위한 텀
-   * minDist : 플릭 판별 로직을 동작하기위한 최소의 움직인 거리
+   * flickTime : Set available time.
+   * flickRange : Minimum distance to figure flick or back to the start point
+   * minDist : Minimum distance to start to figure flick
 
-* 제스쳐 플릭 컴포넌트는 다음과 같이 사용 될 수 있다.<br>
-다음은 플리킹 내부에서 사용되는 제스쳐 플릭 컴포넌트 생성 코드이다.
+* gesture reader for long tab case
+
+   * longTabTerm : Term for figure tab is long tab or just tab
+   * minDist : Minimum distance to quit figure log tab
+
+* gesture reader for double click case
+
+   * clickTime : Available term between each click.
+   * maxDist : Available moment to figure double click
+
+* You can use Gesture flick component like next example.<br>
+Next code is creating gesture reader for flick.
 
 ````javascript
 ......
 this.movedetect = new ne.component.Gesture.Flick({
     flickRange: 50,
     flickTime: 100,
-    clickTime : 200,
     minDist: 10
 });
 ......
 ````
 
-### 이벤트 타입을 체크한다.
+### Check Event type tutorial.
 
-* extractType을 사용하여 flick타입을 체크한다.
+* You can use extractType to figure flick.
 
 ```javascript
 var points = [
@@ -53,7 +62,7 @@ if(this.movedetect.type === 'flick') {
 }
 ```
 
-### 방향을 체크한다.
+### Check direction.
 
 ```javascript
 var points = [
@@ -69,4 +78,4 @@ var points = [
 gestureFlick.getDirection(points);
 ```
 
-* N/S/W/E 의 4방위의 방향값을 돌려준다.
+* The method return N/S/W/E 4 directions.
