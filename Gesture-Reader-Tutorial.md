@@ -10,25 +10,24 @@
 * Require files must be loaded first.
 
 ### Create Gesture Reader for each gesture (such as flick, long tab, double click)
+#### You can create instances with following options.
+* Flick
 
-* create instance with following options.
-* gesture reader for flick case
-
-   * flickTime : Set available time.
+   * flickTime : Available flick time
    * flickRange : Minimum distance to figure flick or back to the start point
    * minDist : Minimum distance to start to figure flick
 
-* gesture reader for long tab case
+* Long tab
 
    * longTabTerm : Term for figure tab is long tab or just tab
    * minDist : Minimum distance to quit figure log tab
 
-* gesture reader for double click case
+* Double click
 
    * clickTime : Available term between each click.
    * maxDist : Available moment to figure double click
 
-* You can use Gesture flick component like next example.<br>
+* You can use Gesture flick component like/ next example.<br>
 Next code is creating gesture reader for flick.
 
 ````javascript
