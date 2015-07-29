@@ -27,7 +27,7 @@
    * clickTime : Available term between each click.
    * maxDist : Available moment to figure double click
 
-* You can use Gesture flick component like/ next example.<br>
+#### You can use Gesture flick component like/ next example.<br>
 Next code is creating gesture reader for flick.
 
 ````javascript
