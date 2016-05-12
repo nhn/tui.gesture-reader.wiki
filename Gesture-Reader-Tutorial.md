@@ -32,7 +32,7 @@ Next code is creating gesture reader for flick.
 
 ````javascript
 ......
-this.movedetect = new ne.component.Gesture.Flick({
+this.movedetect = new tui.component.Gesture.Flick({
     flickRange: 50,
     flickTime: 100,
     minDist: 10
